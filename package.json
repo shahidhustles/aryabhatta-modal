@@ -1,0 +1,35 @@
+{
+  "name": "aryabhata-jee-math-api",
+  "version": "1.0.0",
+  "description": "JEE Mathematics AI API powered by Aryabhata-1.0 model",
+  "main": "app.py",
+  "scripts": {
+    "deploy": "./deploy.sh",
+    "test": "python test_api.py"
+  },
+  "keywords": [
+    "jee",
+    "mathematics",
+    "ai",
+    "modal",
+    "fastapi",
+    "physics-wallah",
+    "aryabhata"
+  ],
+  "author": "Vibenote Team",
+  "license": "MIT",
+  "dependencies": {
+    "modal": ">=0.63.0",
+    "fastapi": ">=0.104.1",
+    "uvicorn": ">=0.24.0",
+    "transformers": ">=4.36.0",
+    "torch": ">=2.1.0",
+    "accelerate": ">=0.24.0",
+    "safetensors": ">=0.4.0",
+    "pydantic": ">=2.5.0",
+    "numpy": ">=1.24.0",
+    "sentencepiece": ">=0.1.99",
+    "protobuf": ">=4.21.0",
+    "requests": ">=2.31.0"
+  }
+}
